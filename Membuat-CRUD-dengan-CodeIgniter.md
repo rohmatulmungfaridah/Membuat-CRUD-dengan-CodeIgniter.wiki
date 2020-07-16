@@ -27,8 +27,8 @@ Fungsi Hapus Data dengan parameter id yang akan dikirim ke dalam button delete. 
 **4. Membuat Halaman Tambah Data**
 
 Sama seperti sebelumnya kita akan membuat view untuk menampilkan form tambah data, kita juga menggunakan bootstrap disini. Oke tambahkan kode berikut ini.
-<img width="960" alt="4 1" src="https://user-images.githubusercontent.com/62323333/87699271-d0dbc980-c7be-11ea-8ebd-d22df07d09d8.png">
-<img width="960" alt="4 2" src="https://user-images.githubusercontent.com/62323333/87699277-d2a58d00-c7be-11ea-8080-a7b1eb8bbee7.png">
+![4 1 1](https://user-images.githubusercontent.com/62323333/87706068-18ffe980-c7c9-11ea-9572-a312d5fd9f7e.png)
+
 
 Perhatikan atribut Form action="/user/save" method"POST" yang artinya ketika tombol save di klik maka akan diarahkan dengan controller user dan memanggil fungsi save yang akan kita buat nanti dan juga menggunakan method POST untuk mengirim data.
 
