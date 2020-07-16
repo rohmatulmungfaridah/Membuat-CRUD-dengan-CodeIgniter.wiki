@@ -59,13 +59,13 @@ Terakhir kita akan redirect ke halaman user apabila berhasil login, kita hanya t
 **9. hasil output tampilan login**
 <img width="960" alt="tampilan login" src="https://user-images.githubusercontent.com/62323333/87704618-e228d400-c7c6-11ea-9806-6843f25f11f6.png">
 
-**10. hasil output tampilan setelah login **
+**10. hasil output tampilan setelah login**
 <img width="960" alt="tampilan setelah login" src="https://user-images.githubusercontent.com/62323333/87704626-e3f29780-c7c6-11ea-8070-5ca90f431f49.png">
 
-**11. tampilan tambah data **
+**11. tampilan tambah data**
 ![tambah data](https://user-images.githubusercontent.com/62323333/87708100-66ca2100-c7cc-11ea-92b5-7d00d85306e5.png)
 
-**12. hasil output tampilan tambah data setelah di save **
+**12. hasil output tampilan tambah data setelah di save**
 ![setelah tambah data](https://user-images.githubusercontent.com/62323333/87708106-6762b780-c7cc-11ea-9017-c78683e75202.png)
 
 **13. hasil konfigurasi delete**
