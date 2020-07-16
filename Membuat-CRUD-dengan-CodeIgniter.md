@@ -35,15 +35,15 @@ Perhatikan atribut Form action="/user/save" method"POST" yang artinya ketika tom
 **5. Membuat Halaman Edit Data**
 
 Sama seperti sebelumnya kita buat file di dalam folder Views untuk menampilkan view edit data, tambahkan kode berikut ini.
-<img width="960" alt="5 1" src="https://user-images.githubusercontent.com/62323333/87702628-d4be1a80-c7c3-11ea-9969-c8e1b62cb54c.png">
-<img width="960" alt="5 2" src="https://user-images.githubusercontent.com/62323333/87702642-d7207480-c7c3-11ea-9ba0-640a5d156128.png">
+![5 1 1](https://user-images.githubusercontent.com/62323333/87706300-7c8a1700-c7c9-11ea-90f4-f85668bad193.png)
 
 Terdapat atribut action="/user/updateData" method="POST" pada formnya yang mengarah ke controller user dan fungsi update Data yang akan kita buat, lalu untuk mengirim data kembali kita menggunakan method POST.
 
 **6. Membuat fungsi pada data pada model, Membuat fungsi untuk menghapus data pada model, Membuat fungsi untuk update**
 
 buka model yang sudah kita buat tadi yaitu M_user, kemudian disini kita akan membuat fungsi saveUser untuk menyimpan data user,embuat fungsi untuk menghapus data pada model, Membuat fungsi untuk update. Kita menggunakan query builder CI 4 seperti berikut, tambahkan kode ini.
-<img width="960" alt="6" src="https://user-images.githubusercontent.com/62323333/87703308-d1775e80-c7c4-11ea-9e9b-b9a0d44cb86a.png">
+![6 1 1](https://user-images.githubusercontent.com/62323333/87706681-1ea9ff00-c7ca-11ea-8815-e384538a69e8.png)
+
 
 **7. Membuat fungsi tambah data, Membuat fungsi Delete, Membuat fungsi edit dan update data**
 
