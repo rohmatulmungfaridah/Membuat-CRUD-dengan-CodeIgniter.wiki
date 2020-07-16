@@ -42,8 +42,7 @@ Terdapat atribut action="/user/updateData" method="POST" pada formnya yang menga
 **6. Membuat fungsi pada data pada model, Membuat fungsi untuk menghapus data pada model, Membuat fungsi untuk update**
 
 buka model yang sudah kita buat tadi yaitu M_user, kemudian disini kita akan membuat fungsi saveUser untuk menyimpan data user,embuat fungsi untuk menghapus data pada model, Membuat fungsi untuk update. Kita menggunakan query builder CI 4 seperti berikut, tambahkan kode ini.
-![6 1 1](https://user-images.githubusercontent.com/62323333/87706681-1ea9ff00-c7ca-11ea-8815-e384538a69e8.png)
-
+![6 1 0](https://user-images.githubusercontent.com/62323333/87707404-3f268900-c7cb-11ea-9577-93e8d89675e2.png)
 
 **7. Membuat fungsi tambah data, Membuat fungsi Delete, Membuat fungsi edit dan update data**
 
@@ -51,7 +50,7 @@ Masuk kedalam controller user kemudian tambahkan fungsi berikut. Pada fungsi kit
 Masih di dalam controller, kita buat fungsi delete untuk menghapus data apabila tombol delete di klik pada halaman user yang tadi sudah kita arahkan.
 Kemudian kita buat fungsi lagi di dalam controller user untuk edit dan hapus data, tambahkan kode berikut.
 Ketika tombol edit di klik pada halaman user maka akan mengarah ke halaman edit user dengan membawa parameter id, kemudian setelah data di update akan redirect kembali ke halaman user.
-<img width="960" alt="7" src="https://user-images.githubusercontent.com/62323333/87704252-50b96200-c7c6-11ea-9a47-359ae265b530.png">
+![6 1 1](https://user-images.githubusercontent.com/62323333/87706681-1ea9ff00-c7ca-11ea-8815-e384538a69e8.png)
 
 **8. Redirect dari login ke user**
 Terakhir kita akan redirect ke halaman user apabila berhasil login, kita hanya tinggal mengganti viewnya saja ketika login berhasil.
