@@ -63,10 +63,17 @@ Terakhir kita akan redirect ke halaman user apabila berhasil login, kita hanya t
 <img width="960" alt="tampilan setelah login" src="https://user-images.githubusercontent.com/62323333/87704626-e3f29780-c7c6-11ea-8070-5ca90f431f49.png">
 
 **11. tampilan tambah data **
-<img width="960" alt="9" src="https://user-images.githubusercontent.com/62323333/87705173-b4905a80-c7c7-11ea-9578-f0700a2b981f.png">
+![tambah data](https://user-images.githubusercontent.com/62323333/87708100-66ca2100-c7cc-11ea-92b5-7d00d85306e5.png)
 
 **12. hasil output tampilan tambah data setelah di save **
-<img width="960" alt="10" src="https://user-images.githubusercontent.com/62323333/87705178-b6f2b480-c7c7-11ea-9249-ca6f9c2dbc09.png">
+![setelah tambah data](https://user-images.githubusercontent.com/62323333/87708106-6762b780-c7cc-11ea-9017-c78683e75202.png)
+
+**13. hasil konfigurasi delete**
+![delete](https://user-images.githubusercontent.com/62323333/87708092-65005d80-c7cc-11ea-8080-5a418dd16bdb.png)
+
+**14. edit data dan output hasil edit data**
+![edit data](https://user-images.githubusercontent.com/62323333/87708719-58c8d000-c7cd-11ea-8ee5-29e8c2ad2174.png)
+![hasil edit](https://user-images.githubusercontent.com/62323333/87708723-5a929380-c7cd-11ea-9dfd-66fede2e0faa.png)
 
 
 
